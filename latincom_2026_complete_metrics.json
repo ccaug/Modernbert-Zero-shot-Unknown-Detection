@@ -1,0 +1,300 @@
+{
+  "accuracy": 0.735,
+  "balanced_accuracy": 0.6757774349344636,
+  "precision_macro": 0.770320639512178,
+  "recall_macro": 0.6757774349344636,
+  "f1_macro": 0.7019230846173143,
+  "precision_weighted": 0.766466575619675,
+  "recall_weighted": 0.735,
+  "f1_weighted": 0.7236588874231364,
+  "mcc": 0.6878135958262614,
+  "cohen_kappa": 0.677458617332035,
+  "confusion_matrix": [
+    [
+      25,
+      0,
+      0,
+      0,
+      14,
+      10,
+      1,
+      0,
+      0,
+      3
+    ],
+    [
+      1,
+      35,
+      0,
+      0,
+      4,
+      4,
+      6,
+      0,
+      0,
+      8
+    ],
+    [
+      0,
+      0,
+      48,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10
+    ],
+    [
+      0,
+      0,
+      11,
+      39,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      9,
+      0,
+      0,
+      0,
+      36,
+      4,
+      1,
+      0,
+      0,
+      27
+    ],
+    [
+      14,
+      1,
+      0,
+      0,
+      1,
+      26,
+      5,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      1,
+      2,
+      46,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      43,
+      0,
+      5
+    ],
+    [
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      42,
+      48
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      248
+    ]
+  ],
+  "per_class": {
+    "DNS Fast-Flux": {
+      "true_positives": 25,
+      "false_positives": 36,
+      "false_negatives": 28,
+      "true_negatives": 711,
+      "precision": 0.40983606550658425,
+      "recall": 0.47169811311854754,
+      "specificity": 0.9518072289029209,
+      "f1_score": 0.4385964911895968,
+      "support": 53
+    },
+    "DoS": {
+      "true_positives": 35,
+      "false_positives": 3,
+      "false_negatives": 23,
+      "true_negatives": 739,
+      "precision": 0.9210526313365651,
+      "recall": 0.6034482757580262,
+      "specificity": 0.9959568733019413,
+      "f1_score": 0.7291666665907118,
+      "support": 58
+    },
+    "DoS + Brute-Force": {
+      "true_positives": 48,
+      "false_positives": 11,
+      "false_negatives": 12,
+      "true_negatives": 729,
+      "precision": 0.8135593218960069,
+      "recall": 0.7999999998666667,
+      "specificity": 0.9851351351218225,
+      "f1_score": 0.8067226890078385,
+      "support": 60
+    },
+    "FTP Brute-Force / Data Exfiltration": {
+      "true_positives": 39,
+      "false_positives": 2,
+      "false_negatives": 12,
+      "true_negatives": 747,
+      "precision": 0.9512195119631172,
+      "recall": 0.7647058822029988,
+      "specificity": 0.9973297730173921,
+      "f1_score": 0.8478260868643668,
+      "support": 51
+    },
+    "HTTP C2": {
+      "true_positives": 36,
+      "false_positives": 20,
+      "false_negatives": 41,
+      "true_negatives": 703,
+      "precision": 0.642857142742347,
+      "recall": 0.4675324674717491,
+      "specificity": 0.972337482697478,
+      "f1_score": 0.5413533834179434,
+      "support": 77
+    },
+    "ICMP Flood": {
+      "true_positives": 26,
+      "false_positives": 22,
+      "false_negatives": 24,
+      "true_negatives": 728,
+      "precision": 0.5416666665538195,
+      "recall": 0.519999999896,
+      "specificity": 0.9706666666537245,
+      "f1_score": 0.5306122448438151,
+      "support": 50
+    },
+    "IRC C2": {
+      "true_positives": 46,
+      "false_positives": 13,
+      "false_negatives": 4,
+      "true_negatives": 737,
+      "precision": 0.7796610168170066,
+      "recall": 0.919999999816,
+      "specificity": 0.9826666666535644,
+      "f1_score": 0.844036697170272,
+      "support": 50
+    },
+    "P2P / UDP Scan": {
+      "true_positives": 43,
+      "false_positives": 3,
+      "false_negatives": 12,
+      "true_negatives": 742,
+      "precision": 0.9347826084924385,
+      "recall": 0.781818181676033,
+      "specificity": 0.9959731543490473,
+      "f1_score": 0.8514851484305461,
+      "support": 55
+    },
+    "Spam": {
+      "true_positives": 42,
+      "false_positives": 0,
+      "false_negatives": 56,
+      "true_negatives": 702,
+      "precision": 0.9999999997619048,
+      "recall": 0.4285714285276968,
+      "specificity": 0.999999999985755,
+      "f1_score": 0.5999999999571428,
+      "support": 98
+    },
+    "UNKNOWN_ATTACK": {
+      "true_positives": 248,
+      "false_positives": 102,
+      "false_negatives": 0,
+      "true_negatives": 450,
+      "precision": 0.7085714285511836,
+      "recall": 0.9999999999596774,
+      "specificity": 0.8152173912895794,
+      "f1_score": 0.8294314381132202,
+      "support": 248
+    }
+  },
+  "specificity_macro": 0.9667090371973226,
+  "specificity_weighted": 0.9320903720940641,
+  "known_accuracy": 0.6159420289855072,
+  "known_f1_macro": 0.6189799408046053,
+  "known_per_class": {
+    "DNS Fast-Flux": {
+      "accuracy": 0.4716981132075472,
+      "total_samples": 53
+    },
+    "DoS": {
+      "accuracy": 0.603448275862069,
+      "total_samples": 58
+    },
+    "DoS + Brute-Force": {
+      "accuracy": 0.8,
+      "total_samples": 60
+    },
+    "FTP Brute-Force / Data Exfiltration": {
+      "accuracy": 0.7647058823529411,
+      "total_samples": 51
+    },
+    "HTTP C2": {
+      "accuracy": 0.4675324675324675,
+      "total_samples": 77
+    },
+    "ICMP Flood": {
+      "accuracy": 0.52,
+      "total_samples": 50
+    },
+    "IRC C2": {
+      "accuracy": 0.92,
+      "total_samples": 50
+    },
+    "P2P / UDP Scan": {
+      "accuracy": 0.7818181818181819,
+      "total_samples": 55
+    },
+    "Spam": {
+      "accuracy": 0.42857142857142855,
+      "total_samples": 98
+    }
+  },
+  "unknown_detection_rate": 1.0,
+  "unknown_total_samples": 248,
+  "unknown_correctly_detected": 248,
+  "unknown_missed": 0,
+  "false_acceptance_rate": 0.0,
+  "false_rejection_rate": 0.18478260869230467,
+  "brier_score": 0.21855891164965272,
+  "expected_calibration_error": 0.22354725919663904,
+  "maximum_calibration_error": 0.7408013258661543,
+  "mean_confidence": 0.8438754081726074,
+  "std_confidence": 0.1295103281736374,
+  "median_confidence": 0.9361884593963623
+}

@@ -1,0 +1,11 @@
+,DNS Fast-Flux,DoS,DoS + Brute-Force,FTP Brute-Force / Data Exfiltration,HTTP C2,ICMP Flood,IRC C2,P2P / UDP Scan,Spam,UNKNOWN_ATTACK
+DNS Fast-Flux,25,0,0,0,14,10,1,0,0,3
+DoS,1,35,0,0,4,4,6,0,0,8
+DoS + Brute-Force,0,0,48,2,0,0,0,0,0,10
+FTP Brute-Force / Data Exfiltration,0,0,11,39,0,0,0,0,0,1
+HTTP C2,9,0,0,0,36,4,1,0,0,27
+ICMP Flood,14,1,0,0,1,26,5,3,0,0
+IRC C2,0,1,0,0,1,2,46,0,0,0
+P2P / UDP Scan,4,1,0,0,0,2,0,43,0,5
+Spam,8,0,0,0,0,0,0,0,42,48
+UNKNOWN_ATTACK,0,0,0,0,0,0,0,0,0,248

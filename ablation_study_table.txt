@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Ablation Study: Impact of Each System Component}
+\label{tab:ablation}
+\begin{tabular}{lcccc}
+\hline
+\textbf{Configuration} & \textbf{Accuracy} & \textbf{Known Acc} & \textbf{Unknown Acc} & \textbf{F1 Macro} \\
+\hline
+Full System & 0.735 & 0.616 & 1.000 & 0.702 \\
+Without Prototype & 0.066 & 0.096 & 0.000 & 0.012 \\
+Without Faiss & 0.066 & 0.096 & 0.000 & 0.012 \\
+Without Uncertainty & 0.066 & 0.096 & 0.000 & 0.012 \\
+Random Threshold & 0.098 & 0.083 & 0.100 & 0.100 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,99 @@
+
+================================================================================
+LATINCOM 2026 - COMPLETE RESULTS SUMMARY
+================================================================================
+Generated: 2026-05-07 20:56:17
+
+================================================================================
+1. MODEL PERFORMANCE SUMMARY
+================================================================================
+
+Overall Metrics (from finetuned model):
+• Accuracy: 0.0000 (0.00%)
+• Known Attack Accuracy: 0.0000 (0.00%)
+• Unknown Detection Rate: 0.0000 (0.00%)
+• F1 Macro: 0.0000
+
+================================================================================
+2. TIMING ANALYSIS
+================================================================================
+
+• Total Time (800 samples): N/A seconds
+• Average per sample: N/A ms
+• Throughput: N/A samples/sec
+• GPU Speedup: N/Ax
+
+================================================================================
+3. CROSS-VALIDATION
+================================================================================
+
+• 5-fold CV Mean Accuracy: N/A
+• CV Std Accuracy: N/A
+
+================================================================================
+4. DEPLOYMENT COSTS (AWS Estimates)
+================================================================================
+
+• GPU (g4dn.xlarge): $N/A per 1M samples
+• CPU (c5.large): $N/A per 1M samples
+
+================================================================================
+5. REAL-TIME FEASIBILITY
+================================================================================
+
+• Total Score: N/A/100
+• Rating: N/A
+
+================================================================================
+6. GENERATED FILES (included in this package)
+================================================================================
+
+• ablation_study_results.csv (0.4 KB)
+• ablation_study_results.png (140.8 KB)
+• ablation_study_table.txt (0.5 KB)
+• attack_type_timing.csv (0.9 KB)
+• base_model_per_sample_timing.csv (78.5 KB)
+• batch_processing_analysis.csv (0.3 KB)
+• confusion_matrix_detailed.csv (0.5 KB)
+• confusion_matrix_detailed.png (249.5 KB)
+• confusion_matrix_heatmap.png (552.0 KB)
+• cumulative_timing.png (205.1 KB)
+• finetuned_iteration_timing.csv (0.3 KB)
+• finetuned_model_per_sample_timing.csv (78.0 KB)
+• latincom_2026_complete_metrics.json (5.9 KB)
+• latincom_2026_complete_results/ (directory with 2 files)
+• latincom_2026_complete_results_20260507_193616.zip (1869.1 KB)
+• latincom_2026_enhanced_results.json (3.8 KB)
+• latincom_2026_individual_reports/ (directory with 2 files)
+• latincom_2026_metrics_summary.csv (0.8 KB)
+• learning_curve.png (174.7 KB)
+• ood_confusion_matrix.png (255.1 KB)
+• ood_final_comparison.csv (0.2 KB)
+• ood_performance_comparison.csv (0.1 KB)
+• ood_rag_system_20260507_192946.zip (180.2 KB)
+• ood_research_report.txt (2.9 KB)
+• ood_unknown_detection.csv (0.3 KB)
+• per_class_roc_curves.png (296.8 KB)
+• roc_pr_curves.png (194.1 KB)
+• sota_comparison.png (125.1 KB)
+• sota_comparison_results.csv (0.4 KB)
+• threshold_sensitivity.png (147.9 KB)
+• timing_analysis_plots.png (429.7 KB)
+• timing_analysis_summary.txt (0.2 KB)
+• top_misclassifications.csv (0.8 KB)
+• traditional_models_timing.png (114.3 KB)
+• tsne_visualization.png (547.9 KB)
+
+================================================================================
+7. HOW TO USE THIS PACKAGE
+================================================================================
+
+1. Extract the ZIP file to your computer
+2. Open CSV files in Excel for data analysis
+3. View PNG files for visualizations
+4. Open HTML files in browser for dashboards
+5. If 'latincom_2026_individual_reports' exists, open index.html
+
+================================================================================
+END OF SUMMARY
+================================================================================

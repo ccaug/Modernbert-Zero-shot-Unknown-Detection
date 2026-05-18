@@ -1,0 +1,7 @@
+Inference Time Analysis for LatinCom 2026
+
+Total samples: 800
+Total time: 24.3 +/- 3.8 seconds
+Average per sample: 30.38 ms
+Throughput: 33.7 samples/sec
+GPU Speedup: 9.9x

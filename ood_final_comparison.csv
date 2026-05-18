@@ -1,0 +1,6 @@
+Model,Accuracy,Known Acc,Unknown Acc,F1 Macro
+Random Forest,0.8152,0.8152,0.0,0.8547
+Logistic Regression,0.8007,0.8007,0.0,0.8375
+SVM,0.7989,0.7989,0.0,0.8319
+OOD Finetuned ModernBERT,0.735,0.6159,1.0,0.7019
+OOD Base ModernBERT,0.3675,0.5326,0.0,0.4405

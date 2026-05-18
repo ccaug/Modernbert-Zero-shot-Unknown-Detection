@@ -1,0 +1,160 @@
+{
+  "ablation": {
+    "full_system": {
+      "name": "Full System",
+      "accuracy": 0.735,
+      "known_accuracy": 0.6159420289855072,
+      "unknown_accuracy": 1.0,
+      "f1_macro": 0.7019230846173143
+    },
+    "prototype_only": {
+      "name": "Prototype Only",
+      "accuracy": 0.07125,
+      "known_accuracy": 0.09601449275362318,
+      "unknown_accuracy": 0.016129032258064516,
+      "f1_macro": 0.015659879970834033
+    },
+    "faiss_only": {
+      "name": "FAISS Only",
+      "accuracy": 0.06625,
+      "known_accuracy": 0.09601449275362318,
+      "unknown_accuracy": 0.0,
+      "f1_macro": 0.01242672919109027
+    },
+    "no_uncertainty": {
+      "name": "No Uncertainty",
+      "accuracy": 0.06625,
+      "known_accuracy": 0.09601449275362318,
+      "unknown_accuracy": 0.0,
+      "f1_macro": 0.01242672919109027
+    },
+    "random_baseline": {
+      "name": "Random Baseline",
+      "accuracy": 0.09375,
+      "known_accuracy": 0.09239130434782608,
+      "unknown_accuracy": 0.0967741935483871,
+      "f1_macro": 0.08469631677993147
+    }
+  },
+  "statistical_tests": {
+    "mcnemar": {
+      "statistic": 52.427374301675975,
+      "p_value": 4.4642067820177544e-13,
+      "significant_95": true
+    },
+    "paired_ttest": {
+      "t_statistic": 7.54410125172939,
+      "p_value": 1.240348014934291e-13,
+      "mean_diff": 0.1725,
+      "significant_95": true
+    }
+  },
+  "sota_comparison": {
+    "Random Forest": {
+      "accuracy": 0.5625,
+      "f1_macro": 0.738178026773469,
+      "inference_time_ms": 0.041782259941101074
+    },
+    "Logistic Regression": {
+      "accuracy": 0.5525,
+      "f1_macro": 0.6779244511378162,
+      "inference_time_ms": 0.007224977016448975
+    },
+    "SVM": {
+      "accuracy": 0.55125,
+      "f1_macro": 0.6715821123573792,
+      "inference_time_ms": 0.45776546001434326
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.585,
+      "f1_macro": 0.7155094882077503,
+      "inference_time_ms": 0.012064576148986816
+    },
+    "MLP Neural Net": {
+      "accuracy": 0.56875,
+      "f1_macro": 0.6418339509978565,
+      "inference_time_ms": 0.004061460494995117
+    },
+    "OOD ModernBERT (Ours)": {
+      "accuracy": 0.735,
+      "f1_macro": 0.7019,
+      "inference_time_ms": 27.99
+    }
+  },
+  "roc_auc": 0.9596774193548387,
+  "pr_auc": 0.9829385555152643,
+  "computational_cost": {
+    "avg_time_ms": 31.201679706573486,
+    "std_time_ms": 3.6057921744848374,
+    "p95_time_ms": 39.912426471710205,
+    "p99_time_ms": 41.6939973831177,
+    "throughput_sec": 32.04955660734261
+  },
+  "threshold_analysis": [
+    {
+      "threshold": 0.3,
+      "accuracy": 0.42625,
+      "unknown_rate": 0.0
+    },
+    {
+      "threshold": 0.35,
+      "accuracy": 0.42625,
+      "unknown_rate": 0.0
+    },
+    {
+      "threshold": 0.39999999999999997,
+      "accuracy": 0.42625,
+      "unknown_rate": 0.0
+    },
+    {
+      "threshold": 0.44999999999999996,
+      "accuracy": 0.42625,
+      "unknown_rate": 0.0
+    },
+    {
+      "threshold": 0.49999999999999994,
+      "accuracy": 0.42625,
+      "unknown_rate": 0.0
+    },
+    {
+      "threshold": 0.5499999999999999,
+      "accuracy": 0.42625,
+      "unknown_rate": 0.0
+    },
+    {
+      "threshold": 0.5999999999999999,
+      "accuracy": 0.42625,
+      "unknown_rate": 0.0
+    },
+    {
+      "threshold": 0.6499999999999999,
+      "accuracy": 0.43125,
+      "unknown_rate": 0.016129032258064516
+    },
+    {
+      "threshold": 0.7,
+      "accuracy": 0.5975,
+      "unknown_rate": 0.5524193548387096
+    },
+    {
+      "threshold": 0.7499999999999999,
+      "accuracy": 0.735,
+      "unknown_rate": 1.0
+    },
+    {
+      "threshold": 0.7999999999999998,
+      "accuracy": 0.735,
+      "unknown_rate": 1.0
+    },
+    {
+      "threshold": 0.8499999999999999,
+      "accuracy": 0.735,
+      "unknown_rate": 1.0
+    },
+    {
+      "threshold": 0.8999999999999999,
+      "accuracy": 0.73375,
+      "unknown_rate": 1.0
+    }
+  ]
+}

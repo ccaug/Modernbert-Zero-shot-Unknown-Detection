@@ -1,0 +1,32 @@
+true,pred,count
+Spam,UNKNOWN_ATTACK,48
+HTTP C2,UNKNOWN_ATTACK,27
+DNS Fast-Flux,HTTP C2,14
+ICMP Flood,DNS Fast-Flux,14
+FTP Brute-Force / Data Exfiltration,DoS + Brute-Force,11
+DNS Fast-Flux,ICMP Flood,10
+DoS + Brute-Force,UNKNOWN_ATTACK,10
+HTTP C2,DNS Fast-Flux,9
+DoS,UNKNOWN_ATTACK,8
+Spam,DNS Fast-Flux,8
+DoS,IRC C2,6
+ICMP Flood,IRC C2,5
+P2P / UDP Scan,UNKNOWN_ATTACK,5
+DoS,HTTP C2,4
+DoS,ICMP Flood,4
+HTTP C2,ICMP Flood,4
+P2P / UDP Scan,DNS Fast-Flux,4
+DNS Fast-Flux,UNKNOWN_ATTACK,3
+ICMP Flood,P2P / UDP Scan,3
+DoS + Brute-Force,FTP Brute-Force / Data Exfiltration,2
+IRC C2,ICMP Flood,2
+P2P / UDP Scan,ICMP Flood,2
+DNS Fast-Flux,IRC C2,1
+DoS,DNS Fast-Flux,1
+FTP Brute-Force / Data Exfiltration,UNKNOWN_ATTACK,1
+HTTP C2,IRC C2,1
+ICMP Flood,DoS,1
+ICMP Flood,HTTP C2,1
+IRC C2,DoS,1
+IRC C2,HTTP C2,1
+P2P / UDP Scan,DoS,1

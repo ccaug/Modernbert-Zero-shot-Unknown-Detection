@@ -1,0 +1,9 @@
+Attack Type,Samples,OOD Finetuned Detection %,OOD Base Detection %
+Benign,121,100.0%,0.0%
+Anomaly,29,100.0%,0.0%
+Brute_Force,26,100.0%,0.0%
+Bot,24,100.0%,0.0%
+Dos Attacks-Goldeneye,18,100.0%,0.0%
+DDoS,15,100.0%,0.0%
+Web_Attack,13,100.0%,0.0%
+Portscan,2,100.0%,0.0%

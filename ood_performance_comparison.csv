@@ -1,0 +1,6 @@
+Model,Time per Sample (ms)
+OOD Finetuned ModernBERT,30.1
+OOD Base ModernBERT,29.43
+Random Forest,0.06
+Logistic Regression,0.0
+SVM,0.51
