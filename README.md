@@ -195,27 +195,6 @@ Run the notebook cells sequentially:
 
 ---
 
-## Citation
-
-If you use this code for research, please cite:
-
-```bibtex
-@inproceedings{latincom2026_ood_rag,
-  title={OOD-Aware RAG-Based Network Attack Classification Using ModernBERT},
-  author={[Authors]},
-  booktitle={LatinCom 2026},
-  year={2026}
-}
-```
-
----
-
-## License
-
-[Specify your license here]
-
----
-
 ## Acknowledgments
 
 - ModernBERT models from Hugging Face
